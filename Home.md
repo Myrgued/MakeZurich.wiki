@@ -1,12 +1,14 @@
 # Box content
 
 **Environmental Challenge**
-<https://makezurich.ch/box/5/>
+https://makezurich.ch/box/5  
+
 **City Gardens**
-<https://makezurich.ch/box/6/>
+https://makezurich.ch/box/6
 
 
 # Useful libs
-**Low Power Arduino**<br>
-<http://www.rocketscream.com/blog/2011/07/04/lightweight-low-power-arduino-library/>
->https://github.com/LowPowerLab/LowPower>
+**Low Power Arduino**  
+
+http://www.rocketscream.com/blog/2011/07/04/lightweight-low-power-arduino-library
+https://github.com/LowPowerLab/LowPower
