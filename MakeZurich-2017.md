@@ -1,14 +1,17 @@
-# Getting started  
+## Getting started  
 https://makezurich.ch/start/basics
 
-# Box content  
+***
+
+## Box content  
 **Environmental Challenge**
 https://makezurich.ch/box/5  
 **City Gardens**
 https://makezurich.ch/box/6
 
+***
 
-# Useful libs
+## Useful libs
 **Low Power Arduino**  
 http://www.rocketscream.com/blog/2011/07/04/lightweight-low-power-arduino-library  
-https://github.com/LowPowerLab/LowPower
+https://github.com/LowPowerLab/LowPower## 
