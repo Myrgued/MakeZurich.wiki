@@ -1,5 +1,7 @@
-# Box content
+# Getting started  
+https://makezurich.ch/start/basics
 
+# Box content  
 **Environmental Challenge**
 https://makezurich.ch/box/5  
 **City Gardens**
