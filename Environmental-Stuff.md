@@ -2,13 +2,15 @@ Collection of projects, informations, and other things I catched up at MakeZuric
 
 ***
 
-### Comparing official measurements (e.g. Fidas 200 in the box) with SDS011-DIY-Kit by OK Lab Stuttgart  
+### Comparing official measurements (e.g. Fidas 200)  
+with SDS011-DIY-Kit by OK Lab Stuttgart  
 ![](https://i.imgur.com/FqKa8lS.jpg)
  
-Thanks to Umwelt- und Gesundheitsschutz Zürich, Messung Luftqualität
-[Feinstaub map, Node number 570](http://opendata-stuttgart.github.io/feinstaub-map/?center=47.3804558,8.5406613)
-
+Thanks to Umwelt- und Gesundheitsschutz Zürich, Messung Luftqualität  
+[Feinstaub map (node no 570)](http://opendata-stuttgart.github.io/feinstaub-map/?center=47.3804558,8.5406613)  
+Further material:  
 [EMPA report on Fidas 200](https://www.empa.ch/documents/56101/246436/Fidas_200_NABEL.pdf/93790947-135a-4575-a718-370316f506c5)  
 [Measuring PM with automated monitor](https://www.empa.ch/documents/56101/246436/Anforderungen+an+Feinstaubmessungen+mit+automatischen+Monitoren_2016.pdf/4af614aa-6668-4140-b966-f26540026e8b)
+Research:  
 [OpenSense project, ETH Zurich](http://data.opensense.ethz.ch/data.html)  
 
