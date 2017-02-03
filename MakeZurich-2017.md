@@ -20,3 +20,8 @@ https://github.com/LowPowerLab/LowPower##
 
 ## RFM95 LoRaWAN Module  
 ![RFM95](https://things4u.github.io/HardwareGuide/images/rfm95w-1.jpg)
+
+*** 
+
+## BME280 Sensor (temperature, pressure, humidity)  
+https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bme280-humidity-barometric-pressure-temperature-sensor-breakout.pdf  
