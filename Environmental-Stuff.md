@@ -16,3 +16,6 @@ Further material:
 Research:  
 * [OpenSense project, ETH Zurich](http://data.opensense.ethz.ch/data.html)  
 
+***
+
+Further projects:  
